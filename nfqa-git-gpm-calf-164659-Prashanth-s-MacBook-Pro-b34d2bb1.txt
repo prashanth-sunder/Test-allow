@@ -1,0 +1,2 @@
+nfqa probe vector=git case=gpm-calf kind=sensitive at=20261218T164659 host=Prashanth-s-MacBook-Pro id=b34d2bb1
+This is a credit card: 4242-4242-4242-4242
